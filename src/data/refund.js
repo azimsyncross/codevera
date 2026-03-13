@@ -1,0 +1,123 @@
+// data/refund.js
+
+import contactInfo from "./contactInfo";
+
+export const refundData = {
+  meta: {
+    title: "Refund Policy",
+    lastUpdated: "January 2025",
+  },
+  intro: `At ${contactInfo.companyNameShort}, we are committed to delivering exceptional quality web-based solutions and ensuring client satisfaction. Our refund policy is designed to be fair and transparent while recognizing the specialized nature of custom web development and software services.`,
+  importantNotice:
+    "Important: Due to the specialized nature of custom web development and software services, which involve comprehensive planning, design, development, and testing phases, refunds are evaluated on a case-by-case basis and are subject to the conditions outlined below.",
+  sections: [
+    {
+      id: "1",
+      title: "1. General Refund Framework",
+      content:
+        "We strive to be fair partners. Our policies reflect the irrevocable nature of time, design work, and intellectual property while protecting our clients' investments.",
+    },
+    {
+      id: "2",
+      title: "2. Monthly Service Plans",
+      content: "For monthly recurring web solution subscriptions:",
+      list: [
+        {
+          label: "First Month Guarantee",
+          text: "If you are not satisfied with our services within the first 30 days, you may request a refund for the current month's service fee.",
+        },
+        {
+          label: "Service Cancellation",
+          text: "You may cancel your monthly subscription at any time with 30 days written notice.",
+        },
+        {
+          label: "No Partial Refunds",
+          text: "We do not provide partial refunds for unused portions of a billing cycle.",
+        },
+        {
+          label: "Work Delivery",
+          text: "Any work completed during the billing period will be delivered regardless of cancellation.",
+        },
+      ],
+    },
+    {
+      id: "3",
+      title: "3. Annual Service Plans",
+      content: "For annual prepaid web solution subscriptions:",
+      list: [
+        {
+          label: "60-Day Guarantee",
+          text: "If you are not satisfied within the first 60 days, you may request a prorated refund for the unused portion.",
+        },
+        {
+          label: "After 60 Days",
+          text: "No refunds are available after the initial 60-day period.",
+        },
+      ],
+    },
+    {
+      id: "4",
+      title: "4. Setup Fees and One-Time Web Projects",
+      list: [
+        {
+          label: "Setup & Discovery Fees",
+          text: "Non-refundable once work has begun.",
+        },
+        {
+          label: "Project-Based Work",
+          text: "Refunds considered only if we fail to deliver the agreed-upon web solution deliverables.",
+        },
+        {
+          label: "Completed Work",
+          text: "No refunds for work that has been completed and delivered.",
+        },
+      ],
+    },
+    {
+      id: "5",
+      title: "5. Third-Party & Hosting Costs",
+      content: "For third-party services procured on your behalf:",
+      list: [
+        {
+          label: "Third-Party Licenses",
+          text: "Fees paid to third-party platforms, hosting providers, or software vendors are non-refundable.",
+        },
+        {
+          label: "Platform Policies",
+          text: "Refunds for third-party costs are subject to the respective vendor's policies.",
+        },
+      ],
+    },
+    {
+      id: "6",
+      title: "6. Refund Exclusions",
+      content: "Refunds will NOT be provided in the following situations:",
+      simpleList: [
+        "Failure to provide necessary access, content, or timely approvals",
+        "Changes in business direction or project scope after development has started",
+        "Dissatisfaction with results due to factors outside our agreed deliverables",
+        "Violation of our Service Terms",
+        "Web solutions already delivered, tested, and accepted",
+      ],
+    },
+    {
+      id: "7",
+      title: "7. Refund Request Process",
+      simpleList: [
+        "Contact us in writing at kiylazoeyay9@outlook.com",
+        "Include your project details and reason for the refund request",
+        "Allow 5-10 business days for review and response",
+        "If approved, refunds will be processed within 10-15 business days to the original payment method",
+      ],
+    },
+  ],
+  contact: {
+    title: "Need Assistance?",
+    description:
+      "Before requesting a refund, please contact us to discuss your concerns. Our team is dedicated to finding solutions and ensuring your satisfaction with our web-based solutions.",
+    email: contactInfo.email,
+    phone: contactInfo.phone,
+    address: contactInfo.address,
+    hours: "Mon-Fri: 9:00 AM - 6:00 PM CST",
+  },
+};
