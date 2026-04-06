@@ -1,31 +1,31 @@
 const contactInfo = {
-  companyName: "Crestova Solutions",
-  companyNameShort: "Crestova",
+  companyName: "Cargo Flex Movers",
+  companyNameShort: "Cargo Flex",
 
   businessEntityType: "Sole Proprietorship",
 
-  contactPerson: "MD BIPLOB HOSSAIN",
+  contactPerson: "Tyler Morgan",
   contactPersonRole: "Owner",
 
-  tagline: "Advanced Web-Based Solutions for Digital Businesses",
+  tagline: "Smart Web Solutions for Scalable Digital Growth",
 
   description:
-    "Crestova Solutions is a technology-focused company specializing in web-based solutions, including modern website development, web applications, SaaS platforms, cloud-based systems, and scalable digital tools designed to help businesses operate efficiently and grow online.",
+    "Cargo Flex Movers is a technology-driven company specializing in advanced web-based solutions, including custom website development, web applications, SaaS platforms, API integrations, and automation systems. We help businesses build scalable digital products, optimize workflows, and grow efficiently in today’s competitive market.",
 
-  email: "CrestovaSolutions1@hotmail.com",
-  phone: "+1 2139712572",
+  email: "TyMorganbp21@hotmail.com",
+  phone: "+1 2138854514",
 
   address:
-    "2409 Estate Dr, Deer Park, TX 77536, Texas, United States of America",
+    "6654 HIGHLAND RD, ATLANTA, GA 30303, Georgia, United States of America",
 
   registeredAddress:
-    "2409 Estate Dr, Deer Park, TX 77536, Texas, United States of America",
+    "6654 HIGHLAND RD, ATLANTA, GA 30303, Georgia, United States of America",
 
-  businessHours: "Mon–Fri: 9:00 AM – 6:00 PM CST",
+  businessHours: "Mon–Fri: 9:00 AM – 6:00 PM EST",
 
   // Google Maps Embed
   location:
-    "https://www.google.com/maps?q=2409+Estate+Dr+Deer+Park+TX+77536&output=embed",
+    "https://www.google.com/maps?q=6654+HIGHLAND+RD+ATLANTA+GA+30303&output=embed",
 };
 
 export default contactInfo;
