@@ -1,30 +1,36 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap");
 @import "tailwindcss";
 
 @theme {
     --font-sans: "Inter", sans-serif;
+    --font-heading: "Outfit", sans-serif;
 
-    /* CORE COLORS - LIGHT THEME */
-    --color-background: #f9fafb; /* Light Gray Background */
-    --color-foreground: #111827; /* Dark Text */
+    /* CORE COLORS - PLATINUM/OBSIDIAN THEME */
+    --color-background: #ffffff; /* Pure White */
+    --color-foreground: #0f172a; /* Slate 900 for high-contrast rich black */
 
-    --color-card: #ffffff; /* White Card */
-    --color-card-foreground: #111827;
+    --color-card: #f8fafc; /* Slate 50 */
+    --color-card-foreground: #0f172a;
 
-    --color-primary: #2563eb; /* Strong Blue */
+    --color-primary: #4f46e5; /* Indigo 600 - Very high converting, trustworthy blue/purple */
     --color-primary-foreground: #ffffff;
 
-    --color-secondary: #f3f4f6; /* Soft Gray */
-    --color-secondary-foreground: #111827;
+    --color-secondary: #f1f5f9; /* Slate 100 */
+    --color-secondary-foreground: #334155; /* Slate 700 */
 
-    --color-accent: #3b82f6;
+    --color-accent: #6366f1; /* Indigo 500 */
     --color-accent-foreground: #ffffff;
 
-    --color-muted: #6b7280; /* Muted text */
-    --color-border: #e5e7eb; /* Light border */
+    --color-muted: #64748b; /* Slate 500 */
+    --color-border: #e2e8f0; /* Slate 200 */
 
     --radius-lg: 1rem;
     --radius-xl: 1.5rem;
+    --radius-2xl: 2rem;
+
+    /* Shadows for premium glass/depth */
+    --shadow-soft: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+    --shadow-glow: 0 0 24px -4px rgba(79, 70, 229, 0.25);
 }
 
 @layer base {
@@ -33,5 +39,32 @@
         color: var(--color-foreground);
         font-family: var(--font-sans);
         antialiased: subpixel-antialiased;
+        overflow-x: hidden;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        font-family: var(--font-heading);
+        letter-spacing: -0.02em;
+    }
+}
+
+@layer utilities {
+    .glass {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    .glass-dark {
+        background: rgba(15, 23, 42, 0.8);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .text-gradient {
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-image: linear-gradient(to right, var(--color-primary), var(--color-accent));
     }
 }

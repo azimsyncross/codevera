@@ -16,77 +16,84 @@ export default function TestimonialSection() {
   const testimonial = data.testimonials[current];
 
   return (
-    <SectionLayout className="bg-secondary/20">
+    <SectionLayout className="bg-slate-50 relative overflow-hidden">
+      {/* Background Decor */}
+      <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[100px] pointer-events-none -translate-y-1/2 translate-x-1/2"></div>
+      
       <SectionHeader
-        subtitle="Testimonials"
-        title="Trusted by Our Clients"
-        description="Here is what our partners have to say about the web solutions we've delivered."
+        subtitle="Voices of Trust"
+        title="Loved by Forward-Thinking Teams"
+        description="Don't just take our word for it. Here is what leading professionals say about our web solutions."
       />
 
-      <div className="max-w-5xl mx-auto">
+      <div className="max-w-5xl mx-auto mt-16 relative z-10">
         {/* Main Active Card */}
-        <div className="relative bg-card rounded-3xl p-8 md:p-16 border border-border shadow-2xl mb-12">
-          <div className="absolute top-8 left-8 opacity-10">
-            <Quote size={80} className="text-primary" />
+        <div className="relative bg-white rounded-[2.5rem] p-10 md:p-16 border border-slate-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] mb-12 flex flex-col md:flex-row gap-12 items-center">
+          
+          {/* Quote Icon Background */}
+          <div className="absolute top-10 left-10 md:left-16 opacity-[0.03] text-primary">
+            <Quote size={120} />
           </div>
 
-          <div className="relative z-10 flex flex-col items-center text-center">
+          <div className="relative z-10 flex-1">
             {/* Stars */}
             <div className="flex gap-1 mb-8">
               {[...Array(5)].map((_, i) => (
-                <Star key={i} className="fill-primary text-primary" size={20} />
+                <Star key={i} className="fill-amber-400 text-amber-400" size={20} />
               ))}
             </div>
 
-            <p className="text-2xl md:text-3xl font-medium text-foreground mb-10 leading-relaxed italic">
+            <p className="text-2xl md:text-3xl font-heading font-semibold text-slate-800 mb-10 leading-tight">
               "{testimonial.quote}"
             </p>
+          </div>
 
-            <div className="flex flex-col items-center">
-              <div className="w-16 h-16 rounded-full bg-linear-to-br from-primary to-accent flex items-center justify-center text-2xl font-bold text-white mb-4">
-                {testimonial.author.charAt(0)}
-              </div>
-              <div className="text-lg font-bold text-foreground">
-                {testimonial.author}
-              </div>
-              <div className="text-muted text-sm">
-                {testimonial.position},{" "}
-                <span className="text-primary">{testimonial.company}</span>
-              </div>
+          <div className="relative z-10 flex flex-col items-center md:items-start pl-0 md:pl-12 border-t md:border-t-0 md:border-l border-slate-100 pt-8 md:pt-0 min-w-[200px]">
+            <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-primary to-accent flex items-center justify-center text-3xl font-heading font-black text-white mb-6 shadow-lg shadow-primary/20 rotate-3">
+              {testimonial.author.charAt(0)}
+            </div>
+            <div className="text-xl font-heading font-bold text-slate-900 mb-1">
+              {testimonial.author}
+            </div>
+            <div className="text-slate-500 font-medium text-center md:text-left">
+              {testimonial.position} <br/>
+              <span className="text-primary font-bold">{testimonial.company}</span>
             </div>
           </div>
 
-          {/* Navigation Buttons (Absolute) */}
-          <button
-            onClick={prev}
-            className="absolute left-4 top-1/2 -translate-y-1/2 p-3 rounded-full bg-background border border-border hover:border-primary text-muted hover:text-primary transition-all md:-left-6 shadow-lg"
-          >
-            <ChevronLeft size={24} />
-          </button>
-          <button
-            onClick={next}
-            className="absolute right-4 top-1/2 -translate-y-1/2 p-3 rounded-full bg-background border border-border hover:border-primary text-muted hover:text-primary transition-all md:-right-6 shadow-lg"
-          >
-            <ChevronRight size={24} />
-          </button>
+          {/* Navigation Buttons */}
+          <div className="absolute -bottom-6 right-10 flex gap-4">
+            <button
+              onClick={prev}
+              className="p-4 rounded-full bg-white border border-slate-100 shadow-lg hover:border-primary/30 text-slate-400 hover:text-primary transition-all hover:scale-105 active:scale-95"
+            >
+              <ChevronLeft size={24} />
+            </button>
+            <button
+              onClick={next}
+              className="p-4 rounded-full bg-white border border-slate-100 shadow-lg hover:border-primary/30 text-slate-400 hover:text-primary transition-all hover:scale-105 active:scale-95"
+            >
+              <ChevronRight size={24} />
+            </button>
+          </div>
         </div>
 
         {/* Small Preview Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 opacity-50 hover:opacity-100 transition-opacity duration-300">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {data.testimonials.slice(0, 3).map((item, index) => (
             <button
               key={index}
               onClick={() => setCurrent(index)}
-              className={`text-left p-6 rounded-2xl bg-card border transition-all ${
+              className={`text-left p-8 rounded-3xl transition-all duration-300 ${
                 index === current
-                  ? "border-primary ring-1 ring-primary"
-                  : "border-border hover:border-primary/50"
+                  ? "bg-white border-2 border-primary/20 shadow-soft scale-[1.02]"
+                  : "bg-white/50 border border-slate-100/50 hover:bg-white hover:border-slate-200 opacity-60 hover:opacity-100"
               }`}
             >
-              <p className="text-xs text-muted mb-3 line-clamp-2">
+              <p className={`text-sm mb-4 line-clamp-3 font-medium ${index === current ? 'text-slate-700' : 'text-slate-500'}`}>
                 "{item.quote}"
               </p>
-              <div className="font-bold text-foreground text-sm">
+              <div className={`font-heading font-bold ${index === current ? 'text-primary' : 'text-slate-900'}`}>
                 {item.company}
               </div>
             </button>

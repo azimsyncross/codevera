@@ -35,6 +35,7 @@ export const data = {
     { name: "Home", path: "/" },
     { name: "About", path: "/about" },
     { name: "Services", path: "/service" },
+    { name: "Pricing", path: "/pricing" },
     { name: "Contact", path: "/contact-us" },
   ],
   services: [
@@ -266,6 +267,7 @@ export const data = {
       { name: "Privacy Policy", path: "/privacy-policy" },
       { name: "Terms & Conditions", path: "/terms-conditions" },
       { name: "Refund Policy", path: "/refund-policy" },
+      { name: "Cookie Policy", path: "/cookie-policy" },
     ],
   },
   about: {
