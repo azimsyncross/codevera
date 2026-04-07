@@ -1,31 +1,31 @@
 const contactInfo = {
-  companyName: "Cargo Flex Movers",
-  companyNameShort: "Cargo Flex",
+  companyName: "Codevera Engineering Construction",
+  companyNameShort: "Codevera",
 
   businessEntityType: "Sole Proprietorship",
 
-  contactPerson: "Tyler Morgan",
+  contactPerson: "Ethan Caldw",
   contactPersonRole: "Owner",
 
-  tagline: "Smart Web Solutions for Scalable Digital Growth",
+  tagline: "Engineering Scalable Web Solutions for Modern Businesses",
 
   description:
-    "Cargo Flex Movers is a technology-driven company specializing in advanced web-based solutions, including custom website development, web applications, SaaS platforms, API integrations, and automation systems. We help businesses build scalable digital products, optimize workflows, and grow efficiently in today’s competitive market.",
+    "We help businesses build scalable digital infrastructure, streamline operations, and achieve sustainable growth through innovative technology.",
 
-  email: "TyMorganbp21@hotmail.com",
-  phone: "+1 2138854514",
+  email: "codeveraengineeringconstruction@hotmail.com",
+  phone: "+1 2139710333",
 
   address:
-    "6654 HIGHLAND RD, ATLANTA, GA 30303, Georgia, United States of America",
+    "2507 HIGHLAND PARK RD, ROANOKE, VA 24011, Virginia, United States of America",
 
   registeredAddress:
-    "6654 HIGHLAND RD, ATLANTA, GA 30303, Georgia, United States of America",
+    "2507 HIGHLAND PARK RD, ROANOKE, VA 24011, Virginia, United States of America",
 
   businessHours: "Mon–Fri: 9:00 AM – 6:00 PM EST",
 
   // Google Maps Embed
   location:
-    "https://www.google.com/maps?q=6654+HIGHLAND+RD+ATLANTA+GA+30303&output=embed",
+    "https://www.google.com/maps?q=2507+HIGHLAND+PARK+RD+ROANOKE+VA+24011&output=embed",
 };
 
 export default contactInfo;
