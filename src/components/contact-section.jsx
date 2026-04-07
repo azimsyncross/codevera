@@ -29,7 +29,7 @@ export default function ContactSection() {
                   <Icon size={20} />
                 </div>
                 <div className="ml-5">
-                  <h3 className="font-bold text-foreground text-lg mb-1">
+                  <h3 className="font-bold text-foreground text-lg mb-1 text-wrap">
                     {item.title}
                   </h3>
                   <p className="text-primary font-medium mb-1 text-sm">

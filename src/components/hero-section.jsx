@@ -39,7 +39,7 @@ export default function HeroSection() {
             </div>
 
             {/* Main Heading */}
-            <h1 className="text-5xl md:text-6xl lg:text-[4.5rem] font-heading font-extrabold tracking-tight text-foreground leading-[1.1] mb-6 drop-shadow-sm">
+            <h1 className="text-4xl md:text-5xl font-heading font-extrabold tracking-tight text-foreground leading-[1.1] mb-6 drop-shadow-sm">
               {restWords}{" "}
               <span className="text-gradient inline-block">
                 {lastWord}
