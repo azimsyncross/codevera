@@ -32,7 +32,7 @@ export default function ContactSection() {
                   <h3 className="font-bold text-foreground text-lg mb-1 text-wrap">
                     {item.title}
                   </h3>
-                  <p className="text-primary font-medium mb-1 text-sm">
+                  <p className="text-primary font-medium mb-1 text-sm wrap-anywhere">
                     {item.value}
                   </p>
                   <p className="text-xs text-muted">{item.subtext}</p>
